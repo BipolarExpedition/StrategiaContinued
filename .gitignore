@@ -185,3 +185,7 @@ UpgradeLog*.htm
 # Microsoft Fakes
 FakesAssemblies/
 .vs/
+
+.vscode/
+
+*.csproj.user

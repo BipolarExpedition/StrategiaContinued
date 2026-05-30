@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <!-- In my case, FrameworkPath needs to be overridden for linux users -->
+        <FrameworkPathOverride>/usr/lib/mono/4.7.2-api/</FrameworkPathOverride>
+    
+        <!-- KSP_DEV is where to grab stock/vanilla files. KS_OUT is where a modded install is -->
+        <KSP_DEV>/media/SSD/Steam/steamapps/common/Kerbal Space Program</KSP_DEV>
+        <KSP_OUT>/media/SSD/Steam/steamapps/common/Kerbal Space Program</KSP_OUT>
+
+        <!-- Post build uses windows commands. Linux users set ExecutePostBuild false. -->
+        <!--    Alse set false if you just dont want to do the post build copy. -->
+        <ExecutePostBuild>false</ExecutePostBuild>
+    </PropertyGroup>
+</Project>
